@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica Azure - Despliegue Web</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+        .container {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+            border-top: 5px solid #0078d4; /* Azul Azure */
+        }
+        h1 {
+            color: #0078d4;
+            margin-bottom: 0.5rem;
+        }
+        .badge {
+            background-color: #e1dfdd;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            margin: 5px;
+            display: inline-block;
+            font-weight: bold;
+        }
+        .badge-nginx { background-color: #009639; color: white; }
+        .badge-linux { background-color: #fca326; color: white; }
+        .badge-azure { background-color: #0078d4; color: white; }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        .footer {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #666;
+            border-top: 1px solid #eee;
+            padding-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>¡Hola desde Azure!</h1>
+        
+        <div>
+            <span class="badge badge-linux">Ubuntu 22.04</span>
+            <span class="badge badge-nginx">Nginx</span>
+            <span class="badge badge-azure">Azure VM</span>
+        </div>
+
+        <p>
+            Esta página ha sido desplegada exitosamente en una Máquina Virtual de Microsoft Azure.
+            El tráfico pasa a través de un NSG y es servido por Nginx.
+        </p>
+
+        <div class="footer">
+            <p><strong>Práctica realizada por:</strong></p>
+            <h3>[PON AQUÍ TU NOMBRE Y APELLIDOS]</h3>
+            <p>Curso 2025</p>
+        </div>
+    </div>
+
+</body>
+</html>
